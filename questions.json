@@ -1,0 +1,32 @@
+[
+  {
+    "questionNo": "Q1",
+    "question": "Donna roughly estimates the product 42 × 797 as follows.<br>- She rounded each number to the nearest ten.<br>- Then she multiplied the numbers.<br>What is her estimate?",
+    "options": ["32,800", "31,200", "31,960", "32,000"],
+    "correct": 3
+  },
+  {
+    "questionNo": "Q2",
+    "question": "Estimate: 199 × 25 — round 199 to the nearest 100 and 25 to the nearest 10.",
+    "options": ["4,800", "4,900", "5,000", "6,000"],
+    "correct": 3
+  },
+  {
+    "questionNo": "Q3",
+    "question": "Estimate: 784 ÷ 19 — round 784 to the nearest 100 and 19 to the nearest 10.",
+    "options": ["38", "39", "40", "41"],
+    "correct": 2
+  },
+  {
+    "questionNo": "Q4",
+    "question": "Estimate: (468 + 325) × 4 — first round 468 and 325 to the nearest 10, then perform the operations.",
+    "options": ["3,100", "3,200", "3,300", "3,400"],
+    "correct": 1
+  },
+  {
+    "questionNo": "Q5",
+    "question": "Estimate: 4,872 ÷ 196 — round 4,872 to the nearest 100 and 196 to the nearest 10.",
+    "options": ["20", "25", "30", "35"],
+    "correct": 1
+  }
+]
